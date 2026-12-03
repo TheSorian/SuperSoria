@@ -1,14 +1,14 @@
 {
   "appName": "SuperSoria",
   "version": "1.2.7",
-  "generatedAt": "2026-12-01T22:15:43.154Z",
-  "sha256": "72e411a1e56a851418ff9afd14da09ec35ce530913571f8f0ee4505f731dd590",
-  "fileSizeCompressedBytes": 19449852,
-  "fileSizeCompressedMB": 18.55,
-  "fileSizeUncompressedMB": 56.16,
+  "generatedAt": "2026-12-03T03:29:10.764Z",
+  "sha256": "95a4a3c8fbf3e93910edf056227e4dde9aac0f8357023efc3c4f15b3ac67f7cf",
+  "fileSizeCompressedBytes": 19483249,
+  "fileSizeCompressedMB": 18.58,
+  "fileSizeUncompressedMB": 56.23,
   "stats": {
-    "totalProducts": 49100,
-    "totalPriceRecords": 86117,
+    "totalProducts": 49197,
+    "totalPriceRecords": 86236,
     "supermarkets": {
       "Mercadona - C/ Eduardo Saavedra": 6071,
       "Mercadona - C/ José Luis Palomar": 6071,
@@ -17,9 +17,9 @@
       "Dia - Calle Sagunto": 8646,
       "Lupa - Plaza Mariano Granados": 3028,
       "Lupa - Almazán": 3028,
-      "Lidl - Avda. Valladolid": 3112,
-      "Hipermercado E.Leclerc - Polígono Las Casas": 10382,
-      "E.Leclerc Express - C/ Mariano Vicén": 10383,
+      "Lidl - Avda. Valladolid": 3193,
+      "Hipermercado E.Leclerc - Polígono Las Casas": 10401,
+      "E.Leclerc Express - C/ Mariano Vicén": 10402,
       "Alcampo - Centro Comercial Camaretas": 18104,
       "Supermercados Calservi - C/ Francisco de Soto": 0
     }
