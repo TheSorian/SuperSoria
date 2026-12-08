@@ -1,17 +1,17 @@
 {
   "appName": "SuperSoria",
   "version": "1.2.7",
-  "generatedAt": "2026-12-07T14:41:46.866Z",
-  "sha256": "69a4de2b4709ef9180e5602fb60facda477f1e1eba551eea57c787965a3fbf19",
-  "fileSizeCompressedBytes": 20163117,
-  "fileSizeCompressedMB": 19.23,
-  "fileSizeUncompressedMB": 57.54,
+  "generatedAt": "2026-12-08T15:15:09.784Z",
+  "sha256": "a97171a04c69ffbe944e494d9454ae5a04002ed736809f2a97f9fbe08fd305b3",
+  "fileSizeCompressedBytes": 21722932,
+  "fileSizeCompressedMB": 20.72,
+  "fileSizeUncompressedMB": 60.93,
   "stats": {
-    "totalProducts": 51202,
-    "totalPriceRecords": 88446,
+    "totalProducts": 55597,
+    "totalPriceRecords": 92878,
     "supermarkets": {
-      "Mercadona - C/ Eduardo Saavedra": 6071,
-      "Mercadona - C/ José Luis Palomar": 6071,
+      "Mercadona - C/ Eduardo Saavedra": 6107,
+      "Mercadona - C/ José Luis Palomar": 6107,
       "Dia - Calle Aguirre": 8694,
       "Dia - Avda. Valladolid": 8694,
       "Dia - Calle Sagunto": 8694,
@@ -20,7 +20,7 @@
       "Lidl - Avda. Valladolid": 3194,
       "Hipermercado E.Leclerc - Polígono Las Casas": 10504,
       "E.Leclerc Express - C/ Mariano Vicén": 10505,
-      "Alcampo - Centro Comercial Camaretas": 19951,
+      "Alcampo - Centro Comercial Camaretas": 24311,
       "Supermercados Calservi - C/ Francisco de Soto": 0
     }
   },
