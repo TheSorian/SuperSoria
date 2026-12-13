@@ -1,11 +1,11 @@
 {
   "appName": "SuperSoria",
   "version": "1.2.7",
-  "generatedAt": "2026-12-12T19:19:39.141Z",
-  "sha256": "a6b64a7f747be84a0d73e2f3a5e17c5a6cb8e5cccd935736f2b3c6c4c074e52b",
-  "fileSizeCompressedBytes": 21779561,
-  "fileSizeCompressedMB": 20.77,
-  "fileSizeUncompressedMB": 61.25,
+  "generatedAt": "2026-12-13T18:54:00.898Z",
+  "sha256": "710f1bed8393bfb8b1e0693cecbc58cb337f0bb9e8acabe9d421657d6fd27814",
+  "fileSizeCompressedBytes": 21813070,
+  "fileSizeCompressedMB": 20.8,
+  "fileSizeUncompressedMB": 61.47,
   "stats": {
     "totalProducts": 55645,
     "totalPriceRecords": 92976,
