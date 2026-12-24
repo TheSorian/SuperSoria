@@ -1,14 +1,14 @@
 {
   "appName": "SuperSoria",
   "version": "1.2.7",
-  "generatedAt": "2026-12-23T11:16:48.892Z",
-  "sha256": "69a6be6cc50f00c577a1d770985ad1b243636e9b66e49bc5588f095d29956ec2",
-  "fileSizeCompressedBytes": 22168310,
+  "generatedAt": "2026-12-24T11:14:55.296Z",
+  "sha256": "f71974f109adc1155156adf4258cd00aaf022218a820f5488367c20e2703e5f6",
+  "fileSizeCompressedBytes": 22169511,
   "fileSizeCompressedMB": 21.14,
-  "fileSizeUncompressedMB": 62.38,
+  "fileSizeUncompressedMB": 62.39,
   "stats": {
-    "totalProducts": 56345,
-    "totalPriceRecords": 94490,
+    "totalProducts": 56347,
+    "totalPriceRecords": 94494,
     "supermarkets": {
       "Mercadona - C/ Eduardo Saavedra": 6174,
       "Mercadona - C/ José Luis Palomar": 6174,
@@ -18,8 +18,8 @@
       "Lupa - Plaza Mariano Granados": 3045,
       "Lupa - Almazán": 3045,
       "Lidl - Avda. Valladolid": 3357,
-      "Hipermercado E.Leclerc - Polígono Las Casas": 10753,
-      "E.Leclerc Express - C/ Mariano Vicén": 10754,
+      "Hipermercado E.Leclerc - Polígono Las Casas": 10755,
+      "E.Leclerc Express - C/ Mariano Vicén": 10756,
       "Alcampo - Centro Comercial Camaretas": 24311,
       "Supermercados Calservi - C/ Francisco de Soto": 0
     }
